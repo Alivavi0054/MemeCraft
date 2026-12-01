@@ -1,4 +1,4 @@
-# Meme Generator Web App
+# MemeCraft — Browser Meme Generator
 
 ![Meme Generator](docs/banner.png)
 
@@ -25,8 +25,8 @@ A lightweight **Python Flask** web application for creating custom memes in your
 ### Run locally
 
 ```sh
-git clone https://github.com/Alivavi0054/Meme-Website-.git
-cd Meme-Website-
+git clone https://github.com/Alivavi0054/MemeCraft.git
+cd MemeCraft
 pip install flask
 python main.py
 ```
